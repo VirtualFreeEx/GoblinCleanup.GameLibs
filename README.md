@@ -6,6 +6,15 @@ on a Unix-like system. WSL might work, but has not been tested. I run
 Linux, so this is why the tooling has been made with all the bullshit
 it has. pleasebepatientimautistic.
 
+## Where?
+
+The source code is available under the following places:
+1. <https://github.com/VirtualFreeEx/GoblinCleanup.GameLibs>;
+2. <https://codeberg.org/libffi/GoblinCleanup.GameLibs>.
+
+The built NuGet packages are available under
+[my GitHub NuGet feed](https://nuget.pkg.github.com/VirtualFreeEx/index.json).
+
 ## Versioning
 
 The package is versioned in the following way:
